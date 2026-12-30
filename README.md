@@ -16,7 +16,7 @@ I write [Automate Anything](https://rubia.substack.com/) on Substack, where I te
 
 <h2> About Me </h2>
 
-- **GTM Engineer (Contract)** at Speechmatics — built the GTM automation layer for a developer-first PLG+SLG company; cut time-from-signal-to-SDR-contact from 24hrs to under 2hrs and lifted qualified opportunities 35%
+- **GTM Engineer (Contract)** — built GTM automation
 
 - Previously **HubSpot Solutions Architect** at Six & Flow — designed ABM infrastructure and automation for 50+ enterprise clients (UK Home Office, Ocado, Markel), built 20+ API integrations
 
