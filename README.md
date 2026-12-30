@@ -18,7 +18,7 @@ I write [Automate Anything](https://rubia.substack.com/) on Substack, where I te
 
 - **GTM Engineer (Contract)** — built GTM automation
 
-- Previously **HubSpot Solutions Architect** at Six & Flow — designed ABM infrastructure and automation for 50+ enterprise clients (UK Home Office, Ocado, Markel), built 20+ API integrations
+- Previously **HubSpot Solutions Architect** — designed ABM infrastructure and automation for 50+ enterprise clients (UK Home Office, Ocado, Markel), built 20+ API integrations
 
 - 12+ years in CRM/RevOps, 15+ HubSpot certifications, Salesforce Admin certified, MSc Digital Marketing (University of Surrey)
 
